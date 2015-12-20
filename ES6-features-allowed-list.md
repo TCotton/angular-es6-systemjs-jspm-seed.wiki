@@ -1,6 +1,6 @@
 The following ES6 features are allowed the build, with all other features prohibited unless the case is argued in the scrum team:
 
-1. [Arrows](https://github.com/lukehoban/es6features#arrows) (only if used to help with local scope - an alternative to using bind)
+1. [Arrows](https://github.com/lukehoban/es6features#arrows) (only if used to help with local scope - an alternative to using [bind](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_objects/Function/bind))
 2. [Classes](https://github.com/lukehoban/es6features#classes)
 3. [Enhanced Object Literals](https://github.com/lukehoban/es6features#enhanced-object-literals)
 4. [Default + Rest + Spread](https://github.com/lukehoban/es6features#default--rest--spread)
