@@ -1,6 +1,6 @@
 Uses the AirBnb style guide: 
 
-https://github.com/airbnb/javascript
+https://github.com/airbnb/javascript <br>
 https://raw.githubusercontent.com/jscs-dev/node-jscs/master/presets/airbnb.json
 
 ```
