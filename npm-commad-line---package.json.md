@@ -1,27 +1,25 @@
 The following npm command line is configured in the package.json file:
 
-## 'npm run start'
+### 'npm run start'
 
 This will create the initial build. 'npm run install' will download and install all npm dependencies
 
-## 'npm run security'
+### 'npm run security'
 
 This will run the [snyk](https://snyk.io/) npm module and will highlight any known security issues.
 
-## 'npm run clean'
+### 'npm run clean'
 
 Will recursively remove all files from the following directories: node_modules, src/js/vendor
 
-## 'npm run bump'
+### 'npm run bump'
 
 Uses the version-bump-prompt module. You will then be given a choice about how to bump the version number is written in the package.json file:
 
 * add image here *
 
-## 'run run changelog'
+### 'run run changelog'
 
 Need to find a decent NPM module for automatically adding changelog entries
 
-
-
-## 'npm run modernizr'
+### 'npm run modernizr'
