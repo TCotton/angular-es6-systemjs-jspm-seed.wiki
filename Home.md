@@ -6,5 +6,6 @@ Welcome to the angular-es6-seed wiki!
 * [Gulp architecture](gulp-architecture)<br>
 * [SASS lint configuration](SASS-lint-configuration)<br>
 * [JSHint configuration](JSHint-configuration)<br>
+* [JavaScript Code Style (JSCS) configuration](JavaScript-Code-Style-(JSCS)-configuration)
 
 
