@@ -1,7 +1,5 @@
 The SASS linter uses the [defaults](https://github.com/brigade/scss-lint/blob/master/lib/scss_lint/linter/README.md) apart from in the following cases:
 
-# Default application configuration that all configurations inherit from.
-
 ```
   BemDepth:
     enabled: true
