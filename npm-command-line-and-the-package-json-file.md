@@ -10,7 +10,7 @@ Creates from the modernizr file from the modernizr-config.json settings
 
 ### 'npm run security'
 
-This will run the [snyk](https://snyk.io/) npm module and will highlight any known security issues.
+This will run the [snyk](https://snyk.io/) npm module and will highlight any known security issues with one or more packages
 
 ### 'npm run clean'
 
