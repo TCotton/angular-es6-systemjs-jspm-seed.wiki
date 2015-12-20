@@ -1,0 +1,1 @@
+* write JavaScript Code Style (JSCS) configuration here
