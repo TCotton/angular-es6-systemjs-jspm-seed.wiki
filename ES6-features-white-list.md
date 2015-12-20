@@ -1,4 +1,4 @@
-The following ES6 features are allowed the build, with all other features prohibited unless the case is argued in the scrum team:
+The following ES6 features are allowed the build, with all other features prohibited unless the case is argued successfully in the scrum team:
 
 1. [Arrows](https://github.com/lukehoban/es6features#arrows) (only if used to help with local scope - an alternative to using [bind](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_objects/Function/bind))
 2. [Classes](https://github.com/lukehoban/es6features#classes)
