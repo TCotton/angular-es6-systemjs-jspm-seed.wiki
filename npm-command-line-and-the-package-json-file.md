@@ -2,7 +2,11 @@ The following npm command line is configured in the package.json file:
 
 ### 'npm run start'
 
-This will create the initial build. 'npm run install' will download and install all npm dependencies
+This will create the initial build. 'npm run install' will download and install all npm dependencies followed by 'npm run modernizr'.
+
+### 'npm run modernizr'
+
+Creates from the modernizr file from the modernizr-config.json settings
 
 ### 'npm run security'
 
@@ -21,5 +25,3 @@ Uses the version-bump-prompt module. You will then be given a choice about how t
 ### 'run run changelog'
 
 Need to find a decent NPM module for automatically adding changelog entries
-
-### 'npm run modernizr'
