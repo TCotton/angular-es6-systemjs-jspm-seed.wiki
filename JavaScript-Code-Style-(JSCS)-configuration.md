@@ -3,6 +3,7 @@ Uses the AirBnb style guide:
 https://github.com/airbnb/javascript
 https://raw.githubusercontent.com/jscs-dev/node-jscs/master/presets/airbnb.json
 
+```
 {
     "esnext": true,
     "disallowSpacesInNamedFunctionExpression": {
@@ -79,3 +80,4 @@ https://raw.githubusercontent.com/jscs-dev/node-jscs/master/presets/airbnb.json
     "validateQuoteMarks": { "mark": "'", "escape": true, "ignoreJSX": true },
     "validateIndentation": 2
 }
+```
