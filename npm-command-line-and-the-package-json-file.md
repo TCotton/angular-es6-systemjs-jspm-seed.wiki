@@ -20,7 +20,7 @@ Will recursively remove all files from the following directories: node_modules, 
 
 Uses the version-bump-prompt module. You will then be given a choice about how to bump the version number is written in the package.json file:
 
-* add image here *
+![screen shot of command line using version-bump-prompt npm module](http://images-css.testing-domain.net/version-bump.png)
 
 ### 'run run changelog'
 
