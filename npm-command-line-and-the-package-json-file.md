@@ -6,15 +6,15 @@ This will create the initial build. 'npm run install' will download and install 
 
 ### 'npm run modernizr'
 
-Creates from the modernizr file from the modernizr-config.json settings
+Creates from the Modernizr file from the modernizr-config.json settings
 
 ### 'npm run security'
 
-This will run the [snyk](https://snyk.io/) npm module and will highlight any known security issues with one or more packages
+This will run the [snyk](https://snyk.io/) npm module and will highlight any known security issues in the npm packages.
 
 ### 'npm run clean'
 
-Will recursively remove all files from the following directories: node_modules, src/js/vendor
+Will recursively remove all files from the following directories: node_modules, src/assets/vendor, jspm_packages, dist.
 
 ### 'npm run bump'
 
