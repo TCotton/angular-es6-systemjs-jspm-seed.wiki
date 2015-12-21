@@ -1,1 +1,1 @@
-* description about how Gulp is used in the project
+The Gulp configuration is divided into the following three directories: dev, prod and common. With settings for the developer and production environments respectively, with a folder, 'common', for tasks that are used for both.
